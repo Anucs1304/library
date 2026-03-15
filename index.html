@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <h1>My Library</h1>
+
+  <button id="newBookBtn">New Book</button>
+
+  <dialog id="bookDialog">
+    <form id="bookForm">
+      <label>Title</label>
+      <input id="title" required>
+
+      <label>Author</label>
+      <input id="author" required>
+
+      <label>Pages</label>
+      <input id="pages" type="number" required>
+
+      <label>
+        <input id="read" type="checkbox"> Read
+      </label>
+
+      <button type="submit">Add Book</button>
+    </form>
+  </dialog>
+
+  <div class="books-container"></div>
+
+</body>
+</html>
